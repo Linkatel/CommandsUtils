@@ -1,0 +1,101 @@
+name: CommandsUtils
+version: '1.0-SNAPSHOT'
+main: mc.linkatel.commandsUtils.CommandsUtils
+api-version: '1.21'
+authors: [ Linkatel ]
+website: linkatel.github.io
+commands:
+  rl:
+    usage: "/rl"
+    description: "Reload quickly the server without confirm. Please note that this command may cause issues."
+    permission: "op"
+
+  heal:
+    usage: "/heal"
+    description: "Restore your life bar to max."
+    permission: "op"
+
+  feed:
+    usage: "/feed"
+    description: "Restore your food bar to max."
+    permission: "op"
+
+  efclear:
+    usage: "/efclear"
+    description: "Clear every effect that the player gets."
+    permission: "op"
+
+  day:
+    usage: "/day"
+    description: "Change the time of day so that it's daytime."
+    permission: "op"
+
+  night:
+    usage: "/night"
+    description: "Change the time of day so that it's night."
+    permission: "op"
+
+  sun:
+    usage: "/sun"
+    description: "Turning weather into sun."
+    permission: "op"
+
+  rain:
+    usage: "/rain"
+    description: "Turning weather into rain."
+    permission: "op"
+
+  storm:
+    usage: "/storm"
+    description: "Turning weather into storm."
+    permission: "op"
+
+  gm:
+    usage: "/gm [c | s | a | spec | help]"
+    description: "Change gamemode from creative to survival, ..."
+    permission: "op"
+
+  fly:
+    usage: "/fly"
+    description: "Fly/Unfly even in survival."
+    permission: "op"
+
+  god:
+    usage: "/god"
+    description: "Become invincible, even in survival."
+    permission: "op"
+
+  repair:
+    usage: "/repair"
+    description: "Repair your item with one command."
+    permission: "op"
+
+  invsee:
+    usage: "/invsee [player]"
+    description: "See the inventory of anyone."
+    permission: "op"
+
+  vanish:
+    usage: "/vanish"
+    description: "Become invisible/visible to anyone"
+    permission: "op"
+
+  freeze:
+    usage: "/freeze [player]"
+    description: "Freeze/Unfreeze a player"
+    permission: "op"
+
+  announce:
+    usage: "/announce <scoreboard> [title] | [message] or /announce [message]"
+    description: "Say something to everyone"
+    permission: "op"
+
+  helputils:
+    usage: "/helputils"
+    description: "Show all commands."
+    permission: "op"
+
+  cu:
+    usage: "/cu rl"
+    description: "Reload la configuration de CommandsUtils"
+    permission: "op"

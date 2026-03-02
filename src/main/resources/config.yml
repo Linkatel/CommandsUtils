@@ -1,0 +1,123 @@
+# ============================
+# ⚙️ CommandsUtils Configuration
+# ============================
+# Each command can be enabled/disabled individually.
+# "permission" determines who can use the command:
+#   - "op"  → only server operators (admins)
+#   - "all" → everyone can use it
+
+commands:
+
+  rl:
+    active: true
+    usage: "/rl"
+    description: "Quickly reload the server without confirmation. May cause issues."
+    permission: "op"
+
+  heal:
+    active: true
+    usage: "/heal [player]"
+    description: "Restore your health or another player's health."
+    permission: "op"
+
+  feed:
+    active: true
+    usage: "/feed [player]"
+    description: "Refill your hunger bar or another player's."
+    permission: "all"
+
+  efclear:
+    active: true
+    usage: "/efclear [player]"
+    description: "Clear all active potion effects from yourself or a player."
+    permission: "op"
+
+  day:
+    active: true
+    usage: "/day"
+    description: "Set the time to day."
+    permission: "op"
+
+  night:
+    active: true
+    usage: "/night"
+    description: "Set the time to night."
+    permission: "op"
+
+  sun:
+    active: true
+    usage: "/sun"
+    description: "Change the weather to clear skies."
+    permission: "op"
+
+  rain:
+    active: true
+    usage: "/rain"
+    description: "Change the weather to rain."
+    permission: "op"
+
+  storm:
+    active: true
+    usage: "/storm"
+    description: "Change the weather to a thunderstorm."
+    permission: "op"
+
+  gm:
+    active: true
+    usage: "/gm [c | s | a | spec | help]"
+    description: "Change your gamemode."
+    permission: "op"
+
+  fly:
+    active: true
+    usage: "/fly"
+    description: "Toggle flight mode on or off."
+    permission: "all"
+
+  god:
+    active: true
+    usage: "/god"
+    description: "Become invincible."
+    permission: "op"
+
+  repair:
+    active: true
+    usage: "/repair"
+    description: "Repair the item in your hand."
+    permission: "op"
+
+  invsee:
+    active: true
+    usage: "/invsee [player]"
+    description: "Open another player's inventory."
+    permission: "op"
+
+  vanish:
+    active: true
+    usage: "/vanish"
+    description: "Toggle your visibility to other players."
+    permission: "op"
+
+  freeze:
+    active: true
+    usage: "/freeze [player]"
+    description: "Freeze or unfreeze a player."
+    permission: "op"
+
+  announce:
+    active: true
+    usage: "/announce <scoreboard> [title]|[message] or /announce [message]"
+    description: "Send a message or scoreboard title to all players."
+    permission: "op"
+
+  helputils:
+    active: true
+    usage: "/helputils"
+    description: "Display all available commands."
+    permission: "all"
+
+  cu:
+    active: true
+    usage: "/cu rl"
+    description: "Reload the CommandsUtils configuration."
+    permission: "op"
